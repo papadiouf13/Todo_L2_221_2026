@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini App to do Coach Diouf 221</title>
+
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+    rel="stylesheet" />
+
+
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+  <div class="app">
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+
+
+    <div class="header">
+      <span class="logo-dot"></span>
+      Mes tâches
+    </div>
+
+
+    <div class="input-row">
+      <input type="text" class="task-input" id="taskInput" name="task" placeholder="Nouvelle tâche…" />
+      <button class="btn-add" id="addBtn">+</button>
+    </div>
+
+
+    <div id="message" class="msg">Aucune tâche pour le moment</div>
+
+
+    <div class="clear-btn-wrap">
+      <button class="btn-clear" id="clearBtn">Tout supprimer</button>
+    </div>
+
+
+    <ul class="task-list" id="taskList"></ul>
+
+
+    <div class="stats-bar">
+      <div class="stat-pill">
+        <div class="stat-num" id="totalTasks">0</div>
+        <div class="stat-label">Total</div>
+      </div>
+
+
+      <div class="stat-pill">
+        <div class="stat-num stat-done" id="doneTasks">0</div>
+        <div class="stat-label">Terminées</div>
+      </div>
+
+
+      <div class="stat-pill">
+        <div class="stat-num stat-remaining" id="remainingTasks">0</div>
+        <div class="stat-label">Restantes</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="confirmModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h3 id="modalTitle">Confirmation</h3>
+      <p id="modalText">Voulez-vous continuer ?</p>
+      <div class="modal-actions">
+        <button type="button" class="modal-btn modal-cancel" id="cancelDeleteBtn">Annuler</button>
+        <button type="button" class="modal-btn modal-confirm" id="confirmDeleteBtn">Confirmer</button>
+      </div>
+    </div>
+  </div>
+
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+
+</html>
